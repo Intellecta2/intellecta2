@@ -1,0 +1,595 @@
+{
+  "english": {
+    "word": {
+      "top1": 0.5,
+      "mrr": 0.525,
+      "misses": [
+        "bus pas replacement",
+        "libary expired",
+        "streetlight dark",
+        "watr charges",
+        "certifcate correction",
+        "garbage collection",
+        "leaking pipe",
+        "parkng penalty",
+        "libary adress",
+        "buses timing"
+      ]
+    },
+    "character": {
+      "top1": 0.9,
+      "mrr": 0.925,
+      "misses": [
+        "watr charges",
+        "garbage collection"
+      ]
+    }
+  },
+  "hindi": {
+    "word": {
+      "top1": 0.44999999999999996,
+      "mrr": 0.475,
+      "misses": [
+        "naya bus pas",
+        "sadak ki light kharab",
+        "batti band",
+        "jal ka paisa",
+        "janam praman patra",
+        "naam sudhar",
+        "kachra uthana",
+        "kooda gadi",
+        "nal tut gaya",
+        "gaadi jurmana",
+        "pata badlo"
+      ]
+    },
+    "glossary": {
+      "top1": 0.7,
+      "mrr": 0.725,
+      "misses": [
+        "naya bus pas",
+        "batti band",
+        "jal ka paisa",
+        "kooda gadi",
+        "nal tut gaya",
+        "gaadi jurmana"
+      ]
+    }
+  },
+  "mean_and_sd": {
+    "selective": {
+      "all": [
+        0.97156,
+        0.00783
+      ],
+      "accepted": [
+        0.99947,
+        0.00168
+      ],
+      "coverage": [
+        0.81244,
+        0.03425
+      ],
+      "rejected": [
+        84.4,
+        15.41428
+      ]
+    },
+    "anomaly": {
+      "global_ap": [
+        0.32771,
+        0.05668
+      ],
+      "seasonal_ap": [
+        0.55864,
+        0.05332
+      ]
+    },
+    "graph": {
+      "degree": [
+        0.10226,
+        0.03365
+      ],
+      "adamic": [
+        0.56086,
+        0.0396
+      ]
+    },
+    "vision": {
+      "clean": [
+        0.97156,
+        0.00783
+      ],
+      "shifted": [
+        0.47933,
+        0.04045
+      ],
+      "augmented_shift": [
+        0.968,
+        0.00576
+      ],
+      "augmented_clean": [
+        0.97467,
+        0.00459
+      ]
+    },
+    "traffic": {
+      "fixed": [
+        126.6064,
+        18.8375
+      ],
+      "fixed_peak": [
+        254.5,
+        29.80772
+      ],
+      "longest": [
+        2.50125,
+        0.54406
+      ],
+      "longest_peak": [
+        8.8,
+        1.54919
+      ]
+    },
+    "bandit": {
+      "greedy": [
+        141.397,
+        141.16443
+      ],
+      "ucb": [
+        109.995,
+        13.56661
+      ]
+    },
+    "edge": {
+      "full": [
+        0.98244,
+        0.00578
+      ],
+      "prototypes": [
+        0.90444,
+        0.01104
+      ],
+      "full_bytes": [
+        517120.0,
+        0.0
+      ],
+      "prototype_bytes": [
+        5120.0,
+        0.0
+      ]
+    },
+    "forecast": {
+      "seasonal": [
+        0.57467,
+        0.01698
+      ],
+      "ridge": [
+        0.44653,
+        0.01249
+      ]
+    }
+  },
+  "seeds_0_to_9": [
+    {
+      "selective": {
+        "all": 0.9755555555555555,
+        "accepted": 1.0,
+        "coverage": 0.8311111111111111,
+        "rejected": 76
+      },
+      "anomaly": {
+        "global_ap": 0.371433171994092,
+        "seasonal_ap": 0.513025581890387
+      },
+      "graph": {
+        "degree": 0.08044429906617354,
+        "adamic": 0.5404757660153219
+      },
+      "vision": {
+        "clean": 0.9755555555555555,
+        "shifted": 0.4488888888888889,
+        "augmented_shift": 0.9644444444444444,
+        "augmented_clean": 0.9777777777777777
+      },
+      "traffic": {
+        "fixed": 142.949,
+        "fixed_peak": 291,
+        "longest": 3.7575000000000003,
+        "longest_peak": 11
+      },
+      "bandit": {
+        "greedy": 180.05000000000015,
+        "ucb": 98.80000000000007
+      },
+      "edge": {
+        "full": 0.9822222222222222,
+        "prototypes": 0.9088888888888889,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5741849706367074,
+        "ridge": 0.45880949402066823
+      }
+    },
+    {
+      "selective": {
+        "all": 0.9622222222222222,
+        "accepted": 1.0,
+        "coverage": 0.8244444444444444,
+        "rejected": 79
+      },
+      "anomaly": {
+        "global_ap": 0.272007586591248,
+        "seasonal_ap": 0.6021108546351389
+      },
+      "graph": {
+        "degree": 0.08740755944327497,
+        "adamic": 0.5593447213699341
+      },
+      "vision": {
+        "clean": 0.9622222222222222,
+        "shifted": 0.5355555555555556,
+        "augmented_shift": 0.9644444444444444,
+        "augmented_clean": 0.9711111111111111
+      },
+      "traffic": {
+        "fixed": 112.787,
+        "fixed_peak": 249,
+        "longest": 2.3865,
+        "longest_peak": 10
+      },
+      "bandit": {
+        "greedy": 180.23000000000013,
+        "ucb": 117.7600000000001
+      },
+      "edge": {
+        "full": 0.9822222222222222,
+        "prototypes": 0.9044444444444445,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5566369198374145,
+        "ridge": 0.4385690574584576
+      }
+    },
+    {
+      "selective": {
+        "all": 0.9555555555555556,
+        "accepted": 1.0,
+        "coverage": 0.7466666666666667,
+        "rejected": 114
+      },
+      "anomaly": {
+        "global_ap": 0.3047045327450047,
+        "seasonal_ap": 0.5631560576456711
+      },
+      "graph": {
+        "degree": 0.15017716077456852,
+        "adamic": 0.620531262674578
+      },
+      "vision": {
+        "clean": 0.9555555555555556,
+        "shifted": 0.4266666666666667,
+        "augmented_shift": 0.9666666666666667,
+        "augmented_clean": 0.98
+      },
+      "traffic": {
+        "fixed": 165.7085,
+        "fixed_peak": 299,
+        "longest": 3.0324999999999998,
+        "longest_peak": 8
+      },
+      "bandit": {
+        "greedy": 419.7300000000002,
+        "ucb": 90.39000000000007
+      },
+      "edge": {
+        "full": 0.9822222222222222,
+        "prototypes": 0.8866666666666667,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5665187218580611,
+        "ridge": 0.43209699599001866
+      }
+    },
+    {
+      "selective": {
+        "all": 0.9711111111111111,
+        "accepted": 1.0,
+        "coverage": 0.8555555555555555,
+        "rejected": 65
+      },
+      "anomaly": {
+        "global_ap": 0.3573361430603967,
+        "seasonal_ap": 0.6275416951558219
+      },
+      "graph": {
+        "degree": 0.16402384666761294,
+        "adamic": 0.5792781596862533
+      },
+      "vision": {
+        "clean": 0.9711111111111111,
+        "shifted": 0.48,
+        "augmented_shift": 0.9644444444444444,
+        "augmented_clean": 0.9733333333333334
+      },
+      "traffic": {
+        "fixed": 120.797,
+        "fixed_peak": 253,
+        "longest": 2.255,
+        "longest_peak": 9
+      },
+      "bandit": {
+        "greedy": 1.670000000000001,
+        "ucb": 109.79000000000008
+      },
+      "edge": {
+        "full": 0.9822222222222222,
+        "prototypes": 0.9222222222222223,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5759311817758284,
+        "ridge": 0.45260635605270677
+      }
+    },
+    {
+      "selective": {
+        "all": 0.98,
+        "accepted": 1.0,
+        "coverage": 0.84,
+        "rejected": 72
+      },
+      "anomaly": {
+        "global_ap": 0.21973144841009343,
+        "seasonal_ap": 0.5789534767238329
+      },
+      "graph": {
+        "degree": 0.10643904463569025,
+        "adamic": 0.5734889575922225
+      },
+      "vision": {
+        "clean": 0.98,
+        "shifted": 0.44,
+        "augmented_shift": 0.9733333333333334,
+        "augmented_clean": 0.9755555555555555
+      },
+      "traffic": {
+        "fixed": 125.8245,
+        "fixed_peak": 259,
+        "longest": 2.234,
+        "longest_peak": 7
+      },
+      "bandit": {
+        "greedy": 180.11000000000016,
+        "ucb": 104.39000000000007
+      },
+      "edge": {
+        "full": 0.9933333333333333,
+        "prototypes": 0.9111111111111111,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5454157965305301,
+        "ridge": 0.4306876056341058
+      }
+    },
+    {
+      "selective": {
+        "all": 0.9755555555555555,
+        "accepted": 1.0,
+        "coverage": 0.8177777777777778,
+        "rejected": 82
+      },
+      "anomaly": {
+        "global_ap": 0.3594939461407163,
+        "seasonal_ap": 0.4735244866969961
+      },
+      "graph": {
+        "degree": 0.09050494565176759,
+        "adamic": 0.5356189049839348
+      },
+      "vision": {
+        "clean": 0.9755555555555555,
+        "shifted": 0.4577777777777778,
+        "augmented_shift": 0.9755555555555555,
+        "augmented_clean": 0.9711111111111111
+      },
+      "traffic": {
+        "fixed": 125.1395,
+        "fixed_peak": 244,
+        "longest": 2.3615,
+        "longest_peak": 10
+      },
+      "bandit": {
+        "greedy": 269.93000000000023,
+        "ucb": 101.20000000000007
+      },
+      "edge": {
+        "full": 0.98,
+        "prototypes": 0.8955555555555555,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5754567446502723,
+        "ridge": 0.4533145726877412
+      }
+    },
+    {
+      "selective": {
+        "all": 0.9777777777777777,
+        "accepted": 0.9946949602122016,
+        "coverage": 0.8377777777777777,
+        "rejected": 73
+      },
+      "anomaly": {
+        "global_ap": 0.35107772257071584,
+        "seasonal_ap": 0.4821057083785017
+      },
+      "graph": {
+        "degree": 0.08293098176710823,
+        "adamic": 0.6073304031029481
+      },
+      "vision": {
+        "clean": 0.9777777777777777,
+        "shifted": 0.5311111111111111,
+        "augmented_shift": 0.9577777777777777,
+        "augmented_clean": 0.9755555555555555
+      },
+      "traffic": {
+        "fixed": 123.70649999999999,
+        "fixed_peak": 237,
+        "longest": 2.3395,
+        "longest_peak": 9
+      },
+      "bandit": {
+        "greedy": 0.2900000000000002,
+        "ucb": 106.89000000000009
+      },
+      "edge": {
+        "full": 0.98,
+        "prototypes": 0.8911111111111111,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5691409605014183,
+        "ridge": 0.43314144097038776
+      }
+    },
+    {
+      "selective": {
+        "all": 0.9733333333333334,
+        "accepted": 1.0,
+        "coverage": 0.8155555555555556,
+        "rejected": 83
+      },
+      "anomaly": {
+        "global_ap": 0.3004458295249827,
+        "seasonal_ap": 0.5616215499896472
+      },
+      "graph": {
+        "degree": 0.10902857986583339,
+        "adamic": 0.5638507074778677
+      },
+      "vision": {
+        "clean": 0.9733333333333334,
+        "shifted": 0.48444444444444446,
+        "augmented_shift": 0.9755555555555555,
+        "augmented_clean": 0.9822222222222222
+      },
+      "traffic": {
+        "fixed": 120.3345,
+        "fixed_peak": 223,
+        "longest": 2.3925,
+        "longest_peak": 8
+      },
+      "bandit": {
+        "greedy": 0.2900000000000002,
+        "ucb": 139.74000000000012
+      },
+      "edge": {
+        "full": 0.9888888888888889,
+        "prototypes": 0.9,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5879204394838115,
+        "ridge": 0.4429725725819324
+      }
+    },
+    {
+      "selective": {
+        "all": 0.9777777777777777,
+        "accepted": 1.0,
+        "coverage": 0.7733333333333333,
+        "rejected": 102
+      },
+      "anomaly": {
+        "global_ap": 0.4198217815276239,
+        "seasonal_ap": 0.5690031025825999
+      },
+      "graph": {
+        "degree": 0.10239268680073615,
+        "adamic": 0.5497191925162639
+      },
+      "vision": {
+        "clean": 0.9777777777777777,
+        "shifted": 0.4577777777777778,
+        "augmented_shift": 0.9666666666666667,
+        "augmented_clean": 0.9733333333333334
+      },
+      "traffic": {
+        "fixed": 134.7165,
+        "fixed_peak": 284,
+        "longest": 2.527,
+        "longest_peak": 10
+      },
+      "bandit": {
+        "greedy": 181.38000000000014,
+        "ucb": 112.12000000000009
+      },
+      "edge": {
+        "full": 0.9822222222222222,
+        "prototypes": 0.9133333333333333,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.5917009350801268,
+        "ridge": 0.45984631347842286
+      }
+    },
+    {
+      "selective": {
+        "all": 0.9666666666666667,
+        "accepted": 1.0,
+        "coverage": 0.7822222222222223,
+        "rejected": 98
+      },
+      "anomaly": {
+        "global_ap": 0.3210448792295451,
+        "seasonal_ap": 0.6153724489558589
+      },
+      "graph": {
+        "degree": 0.04923712530035414,
+        "adamic": 0.47898013614320833
+      },
+      "vision": {
+        "clean": 0.9666666666666667,
+        "shifted": 0.5311111111111111,
+        "augmented_shift": 0.9711111111111111,
+        "augmented_clean": 0.9666666666666667
+      },
+      "traffic": {
+        "fixed": 94.10100000000001,
+        "fixed_peak": 206,
+        "longest": 1.7265000000000001,
+        "longest_peak": 6
+      },
+      "bandit": {
+        "greedy": 0.2900000000000002,
+        "ucb": 118.87000000000009
+      },
+      "edge": {
+        "full": 0.9711111111111111,
+        "prototypes": 0.9111111111111111,
+        "full_bytes": 517120,
+        "prototype_bytes": 5120
+      },
+      "forecast": {
+        "seasonal": 0.6038271253910954,
+        "ridge": 0.4632401986325969
+      }
+    }
+  ]
+}
